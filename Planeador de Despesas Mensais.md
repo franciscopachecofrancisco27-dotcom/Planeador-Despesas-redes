@@ -2,7 +2,7 @@
 
 ## Resumo do mês
 
-Rendimento (€) Orçamento de despesas (€)
+Rendimento (€)900 Orçamento de despesas (€)
 
 Gasto**0,00 €**
 
